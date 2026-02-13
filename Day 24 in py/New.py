@@ -1,0 +1,11 @@
+name = input("Enter your name :")
+age = int(input("Enter your age :"))
+height = float(input("Enter your height :"))
+weight = float(input("Enter your weight :"))
+is_student = bool(input("Are you a student? (True/False) :"))
+
+print("Name :", name, type(name))
+print("Age :", age, type(age))
+print("Height :", height, type(height))
+print("weight :", weight, type(weight))
+print("Is student :", is_student, type(is_student))
